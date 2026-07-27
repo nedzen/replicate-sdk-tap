@@ -5,7 +5,7 @@ A Hermes Agent tap for the Replicate SDK skill.
 ## Installation
 
 ```bash
-hermes skills tap add your-github-username/replicate-sdk-tap
+hermes skills tap add nedzen/replicate-sdk-tap
 hermes skills install replicate-sdk
 ```
 
